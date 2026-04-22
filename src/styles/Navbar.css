@@ -1,20 +1,19 @@
 .nav {
   display: flex;
   justify-content: space-between;
-  padding: 15px 40px;
-  background: #0f172a;
-  color: white;
+  padding: 20px 50px;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
 }
 
 .logo {
-  font-weight: bold;
+  color: #38bdf8;
 }
 
 .link {
   margin-left: 20px;
-  color: white;
+  color: #cbd5f5;
   text-decoration: none;
-  transition: 0.3s;
 }
 
 .link:hover {

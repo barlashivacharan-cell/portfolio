@@ -4,7 +4,8 @@ import "../styles/Navbar.css";
 function Navbar() {
   return (
     <nav className="nav">
-      <h2 className="logo">MyPortfolio</h2>
+      <h2 className="logo">Portfolio</h2>
+
       <div>
         <NavLink to="/" className="link">Home</NavLink>
         <NavLink to="/projects" className="link">Projects</NavLink>

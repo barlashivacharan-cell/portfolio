@@ -1,32 +1,125 @@
-.home {
-  padding: 40px;
+/* CONTAINER */
+.container {
+  padding: 60px 80px;
+  max-width: 1100px;
+  margin: auto;
 }
 
+/* HERO SECTION */
 .hero {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 40px;
+  margin-bottom: 50px;
 }
 
 .hero img {
+  width: 150px;
   border-radius: 50%;
-  width: 120px;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+  transition: 0.3s;
 }
 
-section {
-  margin-top: 30px;
+.hero img:hover {
+  transform: scale(1.05);
+}
+
+/* TEXT */
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-top: 40px;
+}
+
+h3 {
+  color: #cbd5f5;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 15px;
+}
+
+.btn1, .btn2 {
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-right: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn1 {
+  background: linear-gradient(135deg, #3b82f6, #38bdf8);
+  color: white;
+}
+
+.btn1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+.btn2 {
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.btn2:hover {
+  background: #38bdf8;
+  color: black;
+}
+
+/* GLASS CARD */
+.card {
+  background: #ffffff;     /* light card */
+  color: #0f172a;          /* DARK text */
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+/* force text inside card */
+.card h3 {
+  color: #0f172a;
+}
+
+.card p {
+  color: #334155;
+}
+
+/* hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+/* GRID (PROJECTS) */
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* SKILLS */
+.skills {
+  margin-top: 10px;
 }
 
 .skills span {
   display: inline-block;
-  background: #38bdf8;
-  color: white;
-  padding: 8px 12px;
-  margin: 5px;
+  background: rgba(30, 41, 59, 0.8);
+  padding: 8px 14px;
+  margin: 6px;
   border-radius: 20px;
+  border: 1px solid #334155;
   transition: 0.3s;
 }
 
 .skills span:hover {
-  background: #0ea5e9;
+  background: #38bdf8;
+  color: black;
+  transform: scale(1.05);
 }
